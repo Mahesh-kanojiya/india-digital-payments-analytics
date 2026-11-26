@@ -1,0 +1,17 @@
+{
+    "Moving_Average_3M": {
+        "MAE": 891.13,
+        "RMSE": 1004.53,
+        "MAPE_Pct": 4.27
+    },
+    "Holt_Winters_Exp_Smoothing": {
+        "MAE": 366.09,
+        "RMSE": 436.22,
+        "MAPE_Pct": 1.8
+    },
+    "SARIMA_1_1_1_x_1_1_0_12": {
+        "MAE": 346.41,
+        "RMSE": 420.99,
+        "MAPE_Pct": 1.69
+    }
+}

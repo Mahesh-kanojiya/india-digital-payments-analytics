@@ -1,0 +1,5 @@
+Payment_System_ID,Payment_System,Full_Name,Category,Settlement_Type,Operator,Regulatory_Authority,Primary_Use_Case,Typical_Ticket_Size_Tier
+1,UPI,Unified Payments Interface,Retail Instant Payment,Real-Time Gross Deferred,National Payments Corporation of India (NPCI),Reserve Bank of India (RBI),"P2P, P2M Instant Mobile Payments",Low to Medium (Retail)
+2,IMPS,Immediate Payment Service,Retail Instant Payment,Real-Time Immediate 24x7,National Payments Corporation of India (NPCI),Reserve Bank of India (RBI),Account-to-Account Netbanking/Mobile Instant Transfer,"Medium (₹5,000 - ₹50,000)"
+3,NEFT,National Electronic Funds Transfer,Commercial & Retail Net Settlement,"Deferred Net Settlement (Half-Hourly Batches, 24x7)",Reserve Bank of India (RBI),Reserve Bank of India (RBI),"Corporate B2B, Payroll, High-Value Scheduled Payments","High (₹30,000 - ₹500,000)"
+4,RTGS,Real Time Gross Settlement,Wholesale Large-Value Settlement,Continuous Real-Time Gross Settlement,Reserve Bank of India (RBI),Reserve Bank of India (RBI),"Interbank, Treasury, Institutional & Sovereign High-Value Transfers","Very High (> ₹200,000 wholesale)"
